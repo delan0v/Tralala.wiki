@@ -1,0 +1,1 @@
+Aplikacja symulująca działanie strony internetowej banku
